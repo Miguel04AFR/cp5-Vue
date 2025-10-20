@@ -171,7 +171,7 @@ export default {
   margin-bottom: 30px;
   font-size: 2.5rem; 
   font-weight: bold;
-  color: #333;
+  color: black;
 }
 
 form {
