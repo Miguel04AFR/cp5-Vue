@@ -126,7 +126,7 @@ export default {
             <th>Nombre</th>
             <th>Apellidos</th>
             <th>CI</th>
-            <th>Nuevo ingreso</th>
+            <th>Nuevo ingreso?</th>
           </tr>
         </thead>
         <tbody>
