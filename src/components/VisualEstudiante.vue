@@ -130,7 +130,7 @@ export default {
           </tr>
         </thead>
         <tbody>
-          <tr v-for="(estudiante, index) in estudiantes" :key="index">
+          <tr v-for="(estudiante, index) in estudiantes" :key="estudiante.ci">
             <td>{{ estudiante.nombre }}</td>
             <td>{{ estudiante.apellidos }}</td>
             <td>{{ estudiante.ci }}</td>
