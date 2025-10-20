@@ -170,6 +170,7 @@ export default {
   text-align: center;
   margin-bottom: 30px;
   font-size: 2.5rem; 
+  font-weight: bold;
   color: #333;
 }
 
